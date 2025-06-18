@@ -1,0 +1,8 @@
+<form (ngSubmit)="onSubmit()">
+  <label for="message">Votre message :</label>
+  <input type="text" id="message" [(ngModel)]="message" name="message" required>
+  <button type="submit">Envoyer</button>
+</form>
+@if (displayedMessage) {
+  <div>Vous avez écrit : {{ displayedMessage }}</div>
+}
